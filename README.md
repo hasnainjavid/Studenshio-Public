@@ -53,7 +53,7 @@ No advanced settings.
 
 The app should feel calm, student-friendly, and easy to use daily.
 
-This project was built with [Lovable](https://lovable.dev).
+
 
 **Live app**: https://studenshiorunwithfocus.lovable.app
 
