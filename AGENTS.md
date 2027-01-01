@@ -1,0 +1,2 @@
+## Database changes
+Use Lovable Database migrations for schema changes, and keep generated database clients, types, configuration, and environment values platform-managed so they stay aligned with the connected Cloud backend.

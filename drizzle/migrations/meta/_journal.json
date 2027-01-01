@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797231968865,
+      "tag": "0000_restore_users_tasks_notes_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797232003255,
+      "tag": "0001_tighten_existing_insert_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797232025099,
+      "tag": "0002_grant_app_table_access",
+      "breakpoints": true
+    }
+  ]
+}
